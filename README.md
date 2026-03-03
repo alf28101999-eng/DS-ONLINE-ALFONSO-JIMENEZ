@@ -1,2 +1,2 @@
 # DS-ONLINE-ALFONSO-JIMENEZ
-Repositorio persola pra el bootcam de data science para@ the bride 
+Repositorio personal para el bootcam de data science para@ the bride 
